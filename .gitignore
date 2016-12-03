@@ -22,8 +22,8 @@ erl_crash.dump
 /config/prod.secret.exs
 
 # Secret
-.env
 
 /tmp
 
 .DS_Store
+config.bat
